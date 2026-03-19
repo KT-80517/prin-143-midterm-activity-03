@@ -1,0 +1,9 @@
+<?xml version="1.0" ?>
+
+<retail>
+	<inStorage>3</inStorage>
+	<isAvailable>true</isAvailable>
+	<productname>Candy</productname>
+	<productprice>1.00</productprice>
+	<productquantity>10</productquantity>
+</retail>
